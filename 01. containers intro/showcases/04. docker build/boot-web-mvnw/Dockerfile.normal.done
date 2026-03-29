@@ -1,0 +1,41 @@
+# FROM image:digest@sha256 AS stage
+# legacy builder: DOCKER_BUILDKIT=0
+FROM docker.io/library/eclipse-temurin:21.0.9_10-jdk@sha256:394d6d58b8d6827cace56b030be5e6bae169acc659013bf68a5f9fc3d5d88504 AS build
+
+WORKDIR /build
+COPY .mvn .mvn
+COPY mvnw .
+
+COPY pom.xml .
+# /build/pom.xml
+
+# common mistake
+# COPY src .
+# COPY src/* -> /build/*
+COPY src src
+# /build/src
+
+RUN ./mvnw package
+
+# FROM ... AS test
+# RUN test
+
+# FROM image:digest@sha256 AS stage
+FROM docker.io/library/eclipse-temurin:21.0.9_10-jre@sha256:345cf9fb53480f30680815cf120b5479d1fc9050050dcc4939e99de335665d11 AS release
+# --from=staget <FULL_PATH>
+WORKDIR /app
+COPY --from=build /build/target/boot-web-maven-0.0.1-SNAPSHOT.jar app.jar
+
+# # only documentation (good)
+EXPOSE 8080
+
+# non root
+# non existing user
+USER 65001:65001
+
+CMD ["java", "-jar", "app.jar"]
+
+# docker build . -t javaap ->  docker.io/library/javaapp:latest - bad
+# docker build --progress plain . -t registry.local:5000/app/javaapp:1.0.0
+# docker build --network none --progress plain . -t registry.local:5000/app/javaapp:1.0.0
+# docker tag registry.local:5000/app/javaapp:1.0.0 registry.local:5000/app/javaapp:latest

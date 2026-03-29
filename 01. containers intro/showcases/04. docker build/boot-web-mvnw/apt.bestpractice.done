@@ -1,0 +1,21 @@
+# GOOD
+RUN apt-get update && apt-get install -y --no-install-recommends \
+  bzr \
+  cvs \
+  git \
+  mercurial \
+  subversion \
+  curl \
+  && rm -rf /var/lib/apt/lists/*
+
+# BAD
+# fs layer
+RUN apt-get update
+RUN apt-get install -y --no-install-recommends \
+  bzr \
+  cvs \
+  git \
+  mercurial \
+  subversion \
+  curl
+RUN rm -rf /var/lib/apt/lists/*

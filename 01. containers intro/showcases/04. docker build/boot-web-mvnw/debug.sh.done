@@ -1,0 +1,10 @@
+
+original:
+docker run --name app -p 9090:8080 registry.local:5000/app/javaapp-distroless:1.0.0
+
+docker container run -it \
+  --name dbg \
+  --pid container:app \
+  --network container:app \
+  --privileged \
+  ubuntu
