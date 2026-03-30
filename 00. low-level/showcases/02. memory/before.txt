@@ -1,0 +1,20 @@
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]
+7ffd1e4db000-7ffd1e4fd000 rw-p 00000000 00:00 0                          [stack]
+7028fcfa5000-7028fcfa7000 r-xp 00000000 00:00 0                          [vdso]
+7028fcfa3000-7028fcfa5000 r--p 00000000 00:00 0                          [vvar_vclock]
+7028fcfa1000-7028fcfa3000 r--p 00000000 00:00 0                          [vvar]
+00401000-00402000 r-xp 00001000 08:02 2492086                            /home/student/project/00. low-level/showcases/01. syscalls/pause.bin
+00400000-00401000 r--p 00000000 08:02 2492086                            /home/student/project/00. low-level/showcases/01. syscalls/pause.bin
+
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]
+7ffff4d36000-7ffff4d58000 rw-p 00000000 00:00 0                          [stack]
+73daed240000-73daed242000 r-xp 00000000 00:00 0                          [vdso]
+73daed23e000-73daed240000 r--p 00000000 00:00 0                          [vvar_vclock]
+73daed23c000-73daed23e000 r--p 00000000 00:00 0                          [vvar]
+73daed23b000-73daed23c000 rwxp 00000000 00:00 0 
+73daed23a000-73daed23b000 rw-p 00000000 00:00 0 
+2640a000-2640b000 rw-p 00000000 00:00 0                                  [heap]
+00403000-00404000 rw-p 00000000 00:00 0 
+00402000-00403000 r--p 00002000 08:02 2493813                            /home/student/project/00. low-level/showcases/02. memory/memory.bin
+00401000-00402000 r-xp 00001000 08:02 2493813                            /home/student/project/00. low-level/showcases/02. memory/memory.bin
+00400000-00401000 r--p 00000000 08:02 2493813                            /home/student/project/00. low-level/showcases/02. memory/memory.bin

@@ -1,0 +1,23 @@
+        NS TYPE   NPROCS   PID USER             COMMAND
+4026531834 time      264     1 root             /sbin/init splash
+4026531835 cgroup    264     1 root             /sbin/init splash
+4026531836 pid       257     1 root             /sbin/init splash
+4026531837 user      255     1 root             /sbin/init splash
+4026531838 uts       256     1 root             /sbin/init splash
+4026531839 ipc       264     1 root             /sbin/init splash
+4026531840 net       255     1 root             /sbin/init splash
+4026531841 mnt       225     1 root             /sbin/init splash
+
+4026532396 mnt         1 17815 root             ./clone.bin
+4026532400 pid         1 17815 root             ./clone.bin
+
+lrwxrwxrwx 1 root root 0 Mar 30 15:33 cgroup -> 'cgroup:[4026531835]'
+lrwxrwxrwx 1 root root 0 Mar 30 15:33 ipc -> 'ipc:[4026531839]'
+lrwxrwxrwx 1 root root 0 Mar 30 15:33 mnt -> 'mnt:[4026532396]'
+lrwxrwxrwx 1 root root 0 Mar 30 15:33 net -> 'net:[4026531840]'
+lrwxrwxrwx 1 root root 0 Mar 30 15:33 pid -> 'pid:[4026532400]'
+lrwxrwxrwx 1 root root 0 Mar 30 15:35 pid_for_children -> 'pid:[4026532400]'
+lrwxrwxrwx 1 root root 0 Mar 30 15:33 time -> 'time:[4026531834]'
+lrwxrwxrwx 1 root root 0 Mar 30 15:35 time_for_children -> 'time:[4026531834]'
+lrwxrwxrwx 1 root root 0 Mar 30 15:33 user -> 'user:[4026531837]'
+lrwxrwxrwx 1 root root 0 Mar 30 15:33 uts -> 'uts:[4026531838]'
