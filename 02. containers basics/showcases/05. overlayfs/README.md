@@ -1,0 +1,1 @@
+lowerdir=/tmp/overlay/002:/tmp/overlay/001,upperdir=/tmp/overlay/rw,workdir=/tmp/overlay/work

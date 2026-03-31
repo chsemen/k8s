@@ -1,29 +1,17 @@
+# https://docs.docker.com/reference/compose-file/services/
 services:
-  db1:
-    restart: unless-stopped
+  # dns -> db
+  db:
     image: docker.io/library/postgres:18.0-alpine3.22
     environment:
       - POSTGRES_DB=productsdb
       - POSTGRES_USER=productsapp
       - POSTGRES_PASSWORD=secret
-    volumes:
-      - ./docker-entrypoint-initdb.d:/docker-entrypoint-initdb.d:ro
     ports:
-      - "15432:5432"
-    command: ["postgres", "-c", "log_statement=all"]
-  db2:
-    restart: unless-stopped
-    image: docker.io/library/postgres:18.0-alpine3.22
-    environment:
-      - POSTGRES_DB=productsdb
-      - POSTGRES_USER=productsapp
-      - POSTGRES_PASSWORD=secret
+      - "15432:5432" 
     volumes:
-      - ./docker-entrypoint-initdb.d:/docker-entrypoint-initdb.d:ro
-    ports:
-      - "25432:5432"
-    command: ["postgres", "-c", "log_statement=all"]
-  tester:
-    # TODO: -> wait db1, db2 -> requests
-    image: docker.io/library/ubuntu
-    command: ["sh", "-c", "exit 1"]
+      - ./docker-entrypoint-initdb.d:/docker-entrypoint-initdb.d:ro      
+      - data:/var/lib/postgresql/18/docker
+
+volumes:
+  data:
