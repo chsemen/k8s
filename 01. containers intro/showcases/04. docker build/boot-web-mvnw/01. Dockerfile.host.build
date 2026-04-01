@@ -1,0 +1,23 @@
+# https://docs.docker.com/reference/dockerfile/
+# docker build . -t registry.local:5000/library/app-boot:1.0.0
+
+# FROM scratch + ADD rootfs.tgz -> FROM blobs
+
+FROM docker.io/library/eclipse-temurin:21.0.9_10-jdk@sha256:394d6d58b8d6827cace56b030be5e6bae169acc659013bf68a5f9fc3d5d88504 AS build
+
+USER 0:0
+
+# mkdir + cd
+WORKDIR /opt/app
+
+# COPY/ADD
+# ADD - unpack archive (good for rootfs)
+# ADD - download (usually bad)
+COPY target/boot-web-maven-0.0.1-SNAPSHOT.jar app.jar
+
+# best practice
+USER 65532:65532
+
+EXPOSE 8080/tcp
+
+CMD ["java", "-jar", "app.jar"]
