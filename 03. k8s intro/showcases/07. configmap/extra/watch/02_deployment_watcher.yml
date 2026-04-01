@@ -1,0 +1,53 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app
+  namespace: appns
+spec:
+  selector:
+    matchLabels:
+      app: app
+  replicas: 1
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 1
+  template:
+    metadata:
+      name: app
+      labels:
+        app: app
+    spec:
+      containers:
+      - name: app
+        image: registry.local:5000/library/app-watcher:1.0.0
+        resources:
+          requests:
+            memory: "200Mi" # Mi, M
+            cpu: "1000m" # m milli-cpu
+          limits:
+            memory: "200Mi" # Mi, M
+            cpu: "1000m" # m milli-cpu
+        volumeMounts:
+        - name: configdir-volume
+          mountPath: "/configdir"
+          readOnly: true
+        - name: configfile-volume
+          mountPath: /configfile.config
+          subPath: configfile.config
+          readOnly: true
+      volumes:
+      - name: configdir-volume
+        configMap:
+          name: app-config
+          items:
+          - key: app.config
+            path: app.config
+      - name: configfile-volume
+        configMap:
+          name: app-config
+          items:
+          - key: app.config
+            path: configfile.config

@@ -1,0 +1,9 @@
+services:
+  watcher:
+    image: registry.local:5000/library/app-watcher:1.0.0
+    build:
+      context: .
+    volumes:
+      - ./configdir:/configdir:ro
+      - ./configfile.config:/configfile.config:ro
+# docker compose push
