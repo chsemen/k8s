@@ -8,3 +8,5 @@ docker container run -it --rm \
   --network container:app \
   --privileged \
   ubuntu
+
+/proc/<PID>/root

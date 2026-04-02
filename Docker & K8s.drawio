@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" pages="16">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" pages="20">
   <diagram name="Connection" id="Qi4F-4njMQ1CYB-svqfw">
     <mxGraphModel dx="2304" dy="884" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
@@ -3052,7 +3052,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="dGCsaMmQjcVyzJeFVdLm" name="Lab">
-    <mxGraphModel dx="907" dy="446" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="443" dy="218" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -3098,11 +3098,32 @@
         <mxCell id="YXJdxerxcvsmuWL_KJCu-4" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="/etc/passwd&lt;div&gt;student:1000&lt;/div&gt;" vertex="1">
           <mxGeometry height="100" width="80" x="479" y="833" as="geometry" />
         </mxCell>
+        <mxCell id="3nW3iQaagg7sCkxR-W-o-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="1 - Docker.sample -&amp;gt; Dockerfile&lt;div&gt;2 - Dockerfile&lt;/div&gt;&lt;div&gt;3 - Java&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="221" x="575" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="3nW3iQaagg7sCkxR-W-o-2" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="739" y="1479" as="geometry" />
+        </mxCell>
+        <mxCell id="3nW3iQaagg7sCkxR-W-o-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="containerd" vertex="1">
+          <mxGeometry height="60" width="120" x="499" y="1475" as="geometry" />
+        </mxCell>
+        <mxCell id="3nW3iQaagg7sCkxR-W-o-4" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Dockerfile" vertex="1">
+          <mxGeometry height="100" width="80" x="606" y="1475" as="geometry" />
+        </mxCell>
+        <mxCell id="3nW3iQaagg7sCkxR-W-o-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="exit code" vertex="1">
+          <mxGeometry height="60" width="120" x="619" y="1647" as="geometry" />
+        </mxCell>
+        <mxCell id="3nW3iQaagg7sCkxR-W-o-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="!0" vertex="1">
+          <mxGeometry height="41" width="41" x="654.5" y="1690" as="geometry" />
+        </mxCell>
+        <mxCell id="3nW3iQaagg7sCkxR-W-o-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="userns-remap" vertex="1">
+          <mxGeometry height="30" width="60" x="479" y="1638" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="_tPE2BXS8EtenixRstki" name="DockerImageBuilding">
-    <mxGraphModel dx="443" dy="218" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1154" dy="567" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -3338,36 +3359,6 @@
         <mxCell id="cF4w4Ns--z9OZkkX3KKa-34" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="security" vertex="1">
           <mxGeometry height="80" width="80" x="2412" y="1549" as="geometry" />
         </mxCell>
-        <mxCell id="cF4w4Ns--z9OZkkX3KKa-35" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="app" vertex="1">
-          <mxGeometry height="80" width="80" x="1870" y="1953" as="geometry" />
-        </mxCell>
-        <mxCell id="cF4w4Ns--z9OZkkX3KKa-37" edge="1" parent="1" source="cF4w4Ns--z9OZkkX3KKa-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="cF4w4Ns--z9OZkkX3KKa-35" value="PID, Network">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="cF4w4Ns--z9OZkkX3KKa-36" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="dbg&lt;div&gt;(ubuntu)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="80" x="1730" y="1953" as="geometry" />
-        </mxCell>
-        <mxCell id="cF4w4Ns--z9OZkkX3KKa-40" edge="1" parent="1" source="cF4w4Ns--z9OZkkX3KKa-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="cF4w4Ns--z9OZkkX3KKa-39">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="cF4w4Ns--z9OZkkX3KKa-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="fs&lt;div&gt;/proc/1/root&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="111" x="1708" y="2022" as="geometry" />
-        </mxCell>
-        <mxCell id="cF4w4Ns--z9OZkkX3KKa-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="fs&lt;div&gt;/&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="111" x="1860" y="2022" as="geometry" />
-        </mxCell>
-        <mxCell id="cF4w4Ns--z9OZkkX3KKa-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Ext4 -&amp;gt; Up" vertex="1">
-          <mxGeometry height="22" width="127" x="1773" y="2185" as="geometry" />
-        </mxCell>
-        <mxCell id="cF4w4Ns--z9OZkkX3KKa-44" edge="1" parent="1" source="cF4w4Ns--z9OZkkX3KKa-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="cF4w4Ns--z9OZkkX3KKa-43">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="cF4w4Ns--z9OZkkX3KKa-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="" vertex="1">
-          <mxGeometry height="60" width="120" x="1776" y="2207" as="geometry" />
-        </mxCell>
-        <mxCell id="cF4w4Ns--z9OZkkX3KKa-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="" vertex="1">
-          <mxGeometry height="60" width="120" x="1984" y="2207" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
@@ -3390,6 +3381,633 @@
         </mxCell>
         <mxCell id="vr8IVpBc6X2aFK--yU_i-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="userns-remap&lt;div&gt;subuid&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="88" x="-22" y="183" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="RewqBJOLUSDAIpEY0-uP" name="Debug">
+    <mxGraphModel dx="129" dy="260" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ieMeDagzrpEreYhLB3B3-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=none;" value="app" vertex="1">
+          <mxGeometry height="80" width="80" x="785" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-2" edge="1" parent="1" source="ieMeDagzrpEreYhLB3B3-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=none;fontColor=default;" target="ieMeDagzrpEreYhLB3B3-1" value="PID, Network">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=none;" value="dbg&lt;div&gt;(ubuntu)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="600" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-4" edge="1" parent="1" source="ieMeDagzrpEreYhLB3B3-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=none;fontColor=default;" target="ieMeDagzrpEreYhLB3B3-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=none;" value="fs&lt;div&gt;/proc/1/root&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="111" x="600" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=none;" value="fs&lt;div&gt;/&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="111" x="752" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;labelBackgroundColor=none;" value="container" vertex="1">
+          <mxGeometry height="30" width="60" x="632" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;labelBackgroundColor=none;" value="container" vertex="1">
+          <mxGeometry height="30" width="60" x="767" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="debug" vertex="1">
+          <mxGeometry height="30" width="60" x="700" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=none;" value="sleep" vertex="1">
+          <mxGeometry height="80" width="80" x="627.5" y="546" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=none;" value="fs&lt;div&gt;/&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="111" x="611" y="618" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="sleep" vertex="1">
+          <mxGeometry height="60" width="60" x="691" y="546" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="docker exec container&lt;div&gt;docker compose exec svc&lt;/div&gt;&lt;div&gt;kubectl exec&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="221" x="578" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="sleep" vertex="1">
+          <mxGeometry height="80" width="80" x="863" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="ieMeDagzrpEreYhLB3B3-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#ae4132;fillColor=#fad9d5;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="apt" vertex="1">
+          <mxGeometry height="23" width="42.5" x="647.5" y="273" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="erl9mR85BJ-C-lNqQlih" name="Mirror">
+    <mxGraphModel dx="907" dy="846" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YwoJVrCTFodJrubEXqcH-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Dev" vertex="1">
+          <mxGeometry height="60" width="30" x="114" y="241" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-2" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="DockerHub" vertex="1">
+          <mxGeometry height="80" width="120" x="63" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-3" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.55;entryY=0.95;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="proxy" vertex="1">
+          <mxGeometry height="60" width="120" x="73" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Adm/Sec/TechLid" vertex="1">
+          <mxGeometry height="60" width="30" x="428" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-8" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-7" value="sync/copy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-6" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="277" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-11" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-13" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="registry" vertex="1">
+          <mxGeometry height="60" width="120" x="539" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="skopeo&lt;div&gt;crane&lt;/div&gt;&lt;div&gt;regsync&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="60" x="255" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-10" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Dev" vertex="1">
+          <mxGeometry height="60" width="30" x="738" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-18" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;strokeColor=light-dark(#000000,#FF3333);entryX=0.476;entryY=0.081;entryDx=0;entryDy=0;entryPerimeter=0;" target="YwoJVrCTFodJrubEXqcH-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="849" y="6" />
+              <mxPoint x="337" y="6" />
+              <mxPoint x="337" y="31" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="CI/CD" vertex="1">
+          <mxGeometry height="60" width="120" x="789" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="SCA/OSA" vertex="1">
+          <mxGeometry height="30" width="60" x="564" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-16" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="trivy" vertex="1">
+          <mxGeometry height="43" width="120" x="539" y="356" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="7 days - 60 days" vertex="1">
+          <mxGeometry height="30" width="104" x="547" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-19" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.479;entryY=0.061;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;strokeColor=light-dark(#000000,#FF3333);" target="YwoJVrCTFodJrubEXqcH-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="753" y="20" />
+              <mxPoint x="335" y="20" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-21" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=9;" value="image deps" vertex="1">
+          <mxGeometry height="62" width="90" x="288" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-23" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.543;entryY=0.056;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-21" value="maven, npm, go get">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-24" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.396;entryY=1.001;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-27" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-25" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=9;" value="image deps" vertex="1">
+          <mxGeometry height="62" width="90" x="885" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-26" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=9;" value="image release" vertex="1">
+          <mxGeometry height="62" width="90" x="885" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-30" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-29" value="docker build">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-28" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="dockerfile" vertex="1">
+          <mxGeometry height="100" width="80" x="518" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-32" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-31" value="docker push">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="containerd" vertex="1">
+          <mxGeometry height="60" width="120" x="765" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-41" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-38" value="docker pull">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-31" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="registry.local:5000" vertex="1">
+          <mxGeometry height="104" width="163" x="1052" y="446" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-40" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-38" value="docker load">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-36" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="dev.tgz" vertex="1">
+          <mxGeometry height="80" width="120" x="1081" y="712" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-37" edge="1" parent="1" source="YwoJVrCTFodJrubEXqcH-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.003;entryY=0.313;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="YwoJVrCTFodJrubEXqcH-36" value="docker save">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="containerd" vertex="1">
+          <mxGeometry height="60" width="120" x="1375" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="YwoJVrCTFodJrubEXqcH-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="other machine" vertex="1">
+          <mxGeometry height="30" width="60" x="1433" y="558" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="SHnCRm_MIYGvwQIJl8Zb" name="HealthCheck">
+    <mxGraphModel dx="929" dy="260" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-1" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="healthcheck&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;docker, docker compose&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 0, 0));&quot;&gt;not by k8s&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="151" width="113" x="15" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-2" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=9;" value="distroless" vertex="1">
+          <mxGeometry height="80" width="120" x="210" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="java" vertex="1">
+          <mxGeometry height="34" width="56" x="230" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fillColor=#fad9d5;strokeColor=#ae4132;" value="curl" vertex="1">
+          <mxGeometry height="28" width="50" x="324" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fillColor=#fad7ac;strokeColor=#b46504;" value="java" vertex="1">
+          <mxGeometry height="30" width="56" x="312" y="229" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fillColor=#b0e3e6;strokeColor=#0e8088;" value="go/c" vertex="1">
+          <mxGeometry height="30" width="56" x="286" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="docker desktop&lt;div&gt;- init&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="143.5" x="41.5" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-10" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="app.jar" vertex="1">
+          <mxGeometry height="80" width="120" x="30" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-11" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="10%-40%" vertex="1">
+          <mxGeometry height="80" width="120" x="178" y="512" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-12" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="libs.jar&lt;div&gt;(unchanged)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="210" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="layer" vertex="1">
+          <mxGeometry height="30" width="60" x="348" y="439" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="reuse" vertex="1">
+          <mxGeometry height="60" width="144" x="8.5" y="694" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-15" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="libs.jar&lt;div&gt;(unchanged)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-60" y="669" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="not-reuse" vertex="1">
+          <mxGeometry height="60" width="144" x="12" y="602" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-17" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="10%-40%&lt;div&gt;1 mb&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-56" y="547" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="base image reuse&lt;div&gt;(debian...)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="401" x="15" y="849" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="500mb" vertex="1">
+          <mxGeometry height="177" width="78" x="181" y="679" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="base image java" vertex="1">
+          <mxGeometry height="60" width="144" x="21" y="773" as="geometry" />
+        </mxCell>
+        <mxCell id="lKovHl8bmVJjzfLEAzu4-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="base image python" vertex="1">
+          <mxGeometry height="60" width="144" x="271" y="773" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="vVG4Yj9IDKSm6mS98KSz" name="K8s">
+    <mxGraphModel dx="1707" dy="2046" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="node" vertex="1">
+          <mxGeometry height="207" width="120" x="140" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="node" vertex="1">
+          <mxGeometry height="207" width="120" x="301" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="dockerd" vertex="1">
+          <mxGeometry height="60" width="120" x="-71" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="containerd" vertex="1">
+          <mxGeometry height="60" width="120" x="-71" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="runc" vertex="1">
+          <mxGeometry height="60" width="120" x="-71" y="532" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-7" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="k8s" vertex="1">
+          <mxGeometry height="60" width="120" x="102" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="containerd" vertex="1">
+          <mxGeometry height="60" width="120" x="95" y="293" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="containerd" vertex="1">
+          <mxGeometry height="60" width="120" x="282" y="293" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-12" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-11" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="registry.local:5000&lt;div&gt;app-...:1.0.0&lt;/div&gt;&lt;div&gt;nginx, httpd&lt;/div&gt;" vertex="1">
+          <mxGeometry height="107" width="146" x="-226" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="docker" vertex="1">
+          <mxGeometry height="60" width="120" x="-382" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-14" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.07;entryY=0.4;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-11" value="docker push">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-318" y="100" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="HTTPS" vertex="1">
+          <mxGeometry height="22" width="76" x="-306" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="OS&lt;div&gt;1. /usr/.../ca-certificates&lt;/div&gt;&lt;div&gt;2. update-ca-certificates&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="152" x="-353" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-17" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=21;" value="registry.local" vertex="1">
+          <mxGeometry height="56" width="106" x="-166" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-21" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-18" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=21;" value="ca" vertex="1">
+          <mxGeometry height="56" width="106" x="-133" y="245.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-19" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=106;entryDy=38.5;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="29" width="29" x="-179" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="/etc/ssl/ca-....crt" vertex="1">
+          <mxGeometry height="60" width="120" x="-473" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-25" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=21;" value="172...." vertex="1">
+          <mxGeometry height="56" width="106" x="-488" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-30" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-29" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="&lt;strike&gt;Docker Swarm&lt;/strike&gt;" vertex="1">
+          <mxGeometry height="21" width="147" x="-369" y="-273" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Kubernetes" vertex="1">
+          <mxGeometry height="21" width="147" x="-186.5" y="-273" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-31" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="control plane" vertex="1">
+          <mxGeometry height="80" width="80" x="-335.5" y="-228" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;verticalAlign=top;" value="node" vertex="1">
+          <mxGeometry height="138" width="120" x="-154" y="-192" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;verticalAlign=top;" value="node" vertex="1">
+          <mxGeometry height="138" width="120" x="-2" y="-192" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-34" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="etcd" vertex="1">
+          <mxGeometry height="66" width="60" x="-366" y="-180" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-37" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-35" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="kubelet&lt;div&gt;(systemd)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="59" width="59" x="-189" y="-100" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-38" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-31">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="12" y="-225" />
+              <mxPoint x="-221" y="-225" />
+              <mxPoint x="-221" y="-188" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-36" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="kubelet&lt;div&gt;(systemd)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="59" width="59" x="-17" y="-100" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="containerd" vertex="1">
+          <mxGeometry height="44" width="63" x="-128" y="-87" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="containerd" vertex="1">
+          <mxGeometry height="44" width="63" x="39" y="-87" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-42" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="container" vertex="1">
+          <mxGeometry height="50" width="50" x="-166" y="-172" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-43" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="container" vertex="1">
+          <mxGeometry height="50" width="50" x="-12.5" y="-172" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="CNI" vertex="1">
+          <mxGeometry height="19" width="120" x="-128" y="-168" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Flannel" vertex="1">
+          <mxGeometry height="19" width="62" x="-145" y="-141" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fillColor=#b0e3e6;strokeColor=#0e8088;" value="Calico" vertex="1">
+          <mxGeometry height="19" width="62" x="-116" y="-122" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Cilium" vertex="1">
+          <mxGeometry height="19" width="62" x="-83" y="-141" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-48" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="DB" vertex="1">
+          <mxGeometry height="80" width="60" x="174" y="-219" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-49" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;rotation=90;" value="" vertex="1">
+          <mxGeometry height="80" width="38" x="220" y="-168" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-50" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="S3" vertex="1">
+          <mxGeometry height="52" width="93" x="144" y="-134" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fillColor=#b0e3e6;strokeColor=#0e8088;" value="CSI" vertex="1">
+          <mxGeometry height="30" width="120" x="-97" y="-33" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="..." vertex="1">
+          <mxGeometry height="23" width="65" x="-125" y="-3" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="&lt;div&gt;0. K8s The Hard Way&lt;/div&gt;1. Kubeadm - handmade&lt;div&gt;&amp;nbsp; Kubespray&lt;/div&gt;&lt;div&gt;2. Distributive:&lt;/div&gt;&lt;div&gt;&amp;nbsp; MiniKube (test)&lt;/div&gt;&lt;div&gt;&amp;nbsp; ----------------------&lt;/div&gt;&lt;div&gt;&amp;nbsp; microk8s&lt;/div&gt;&lt;div&gt;&amp;nbsp; k3s&lt;/div&gt;&lt;div&gt;&amp;nbsp; ...&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; Deckhouse&lt;/div&gt;&lt;div&gt;&amp;nbsp; Shturval&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; CozyStack&lt;/div&gt;&lt;div&gt;&amp;nbsp; openshift (RHEL)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="221" width="154" x="-553" y="-110" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-59" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-58" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="kubectl&lt;div&gt;(cli)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="46" width="86" x="-604" y="-549" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-55" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Admin/Dev" vertex="1">
+          <mxGeometry height="60" width="30" x="-576" y="-489" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="control plane" vertex="1">
+          <mxGeometry height="250" width="223" x="-387" y="-634" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-57" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="kubelet" vertex="1">
+          <mxGeometry height="53" width="53" x="-395" y="-419" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-58" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="api-server" vertex="1">
+          <mxGeometry height="53" width="53" x="-374" y="-580" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-61" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-60" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=13;" value="CA" vertex="1">
+          <mxGeometry height="65" width="59" x="-369" y="-675" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="mTLS" vertex="1">
+          <mxGeometry height="30" width="60" x="-478" y="-616" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-63" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=19;" value="cert:&lt;div&gt;&quot;username&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="79" x="-539" y="-520" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-66" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-65" value="info stealer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-64" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=19;" value="private&lt;div&gt;key&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="63" x="-652" y="-520" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-65" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="attacker" vertex="1">
+          <mxGeometry height="80" width="120" x="-680.5" y="-744" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-67" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="etcd" vertex="1">
+          <mxGeometry height="68" width="60" x="-377.5" y="-509" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-68" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-67">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-69" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=15;" value="manifest" vertex="1">
+          <mxGeometry height="54" width="51" x="-342" y="-523" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-70" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="controller-manager" vertex="1">
+          <mxGeometry height="53" width="53" x="-239.5" y="-616" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-71" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.014;entryY=0.555;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-72" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;size=15;" value="manifest&lt;div&gt;node:1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="51" x="-332" y="-513" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-74" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-73" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="scheduler" vertex="1">
+          <mxGeometry height="53" width="53" x="-226" y="-509" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;verticalAlign=top;" value="node" vertex="1">
+          <mxGeometry height="153" width="120" x="-71" y="-600" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-76" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;verticalAlign=top;" value="node" vertex="1">
+          <mxGeometry height="153" width="120" x="75" y="-602.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-78" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-58">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-134" y="-452" />
+              <mxPoint x="-134" y="-553" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-80" edge="1" parent="1" source="mrYKbDKf9hl8WdEmg1tl-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="mrYKbDKf9hl8WdEmg1tl-58">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87" y="-387" />
+              <mxPoint x="-131" y="-387" />
+              <mxPoint x="-131" y="-553" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-79" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="kubelet" vertex="1">
+          <mxGeometry height="58" width="58" x="58" y="-481" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-77" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="kubelet" vertex="1">
+          <mxGeometry height="58" width="58" x="-90" y="-481" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-81" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="containerd" vertex="1">
+          <mxGeometry height="48" width="73" x="-32" y="-476" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-82" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="pod" vertex="1">
+          <mxGeometry height="66" width="66" x="-58" y="-569" as="geometry" />
+        </mxCell>
+        <mxCell id="mrYKbDKf9hl8WdEmg1tl-83" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="containerd" vertex="1">
+          <mxGeometry height="48" width="73" x="116" y="-476" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;verticalAlign=top;" value="Pod" vertex="1">
+          <mxGeometry height="222" width="120" x="-286" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fillColor=#fad7ac;strokeColor=#b46504;" value="container" vertex="1">
+          <mxGeometry height="70" width="70" x="-261" y="879" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 51, 51));&quot;&gt;Pod != Docker Compose&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="161" x="-140" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="debug" vertex="1">
+          <mxGeometry height="59" width="59" x="-260" y="939" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-6" edge="1" parent="1" source="RGpmGOlwLaLYF6EIyHh2-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="RGpmGOlwLaLYF6EIyHh2-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-389.92447916666674" y="796.7447916666667" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="init" vertex="1">
+          <mxGeometry height="43" width="43" x="-279" y="824" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-7" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="vault" vertex="1">
+          <mxGeometry height="80" width="60" x="-419.92447916666674" y="756.7447916666667" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-8" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="db" vertex="1">
+          <mxGeometry height="80" width="60" x="-60" y="874" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-9" edge="1" parent="1" source="RGpmGOlwLaLYF6EIyHh2-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="RGpmGOlwLaLYF6EIyHh2-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="sidecar" vertex="1">
+          <mxGeometry height="43" width="43" x="-310" y="847" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="" vertex="1">
+          <mxGeometry height="60" width="16" x="-299" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Network" vertex="1">
+          <mxGeometry height="30" width="70" x="-201" y="830.5" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;verticalAlign=top;" value="Pod" vertex="1">
+          <mxGeometry height="222" width="166" x="-263" y="1059" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="php" vertex="1">
+          <mxGeometry height="65" width="65" x="-162" y="1182" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="sock" vertex="1">
+          <mxGeometry height="25" width="25" x="-169.5" y="1115" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-18" edge="1" parent="1" source="RGpmGOlwLaLYF6EIyHh2-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="RGpmGOlwLaLYF6EIyHh2-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="nginx" vertex="1">
+          <mxGeometry height="55" width="55" x="-251" y="1155" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-19" edge="1" parent="1" source="RGpmGOlwLaLYF6EIyHh2-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.586;entryY=0.001;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="RGpmGOlwLaLYF6EIyHh2-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="sidecar" vertex="1">
+          <mxGeometry height="30" width="60" x="-251" y="1215" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;verticalAlign=top;" value="Pod" vertex="1">
+          <mxGeometry height="222" width="166" x="8" y="1067" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-31" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="service&lt;div&gt;(tcp/udp)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="58" x="209" y="1151" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-32" edge="1" parent="1" source="RGpmGOlwLaLYF6EIyHh2-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="RGpmGOlwLaLYF6EIyHh2-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-33" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="nginx" vertex="1">
+          <mxGeometry height="55" width="55" x="64" y="1159" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;verticalAlign=top;" value="Pod" vertex="1">
+          <mxGeometry height="222" width="166" x="293" y="1067" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-30" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="php" vertex="1">
+          <mxGeometry height="65" width="65" x="356" y="1164" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-34" edge="1" parent="1" source="RGpmGOlwLaLYF6EIyHh2-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.586;entryY=0.001;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="RGpmGOlwLaLYF6EIyHh2-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="get" vertex="1">
+          <mxGeometry height="30" width="60" x="-479.92" y="-589" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="api-resources" vertex="1">
+          <mxGeometry height="30" width="60" x="-374" y="-787" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="k get &amp;lt;type&amp;gt;&lt;div&gt;k describe &amp;lt;type&amp;gt; &amp;lt;name&amp;gt;&lt;/div&gt;&lt;div&gt;k get &amp;lt;type&amp;gt; &amp;lt;name&amp;gt; -o yaml&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="222.5" x="-267" y="-799" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="k logs &amp;lt;pod&amp;gt;&lt;div&gt;k exec -it &amp;lt;pod&amp;gt; -- /bin/bash&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="222.5" x="-44.5" y="-798" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-41" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="yaml: manifest&lt;div&gt;desired state&lt;/div&gt;&lt;div&gt;- pod&lt;/div&gt;&lt;div&gt;- object&lt;/div&gt;" vertex="1">
+          <mxGeometry height="163" width="132" x="185" y="-868" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="k apply -f &amp;lt;manifest&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="164" y="-911" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Inf as Code" vertex="1">
+          <mxGeometry height="30" width="93" x="317" y="-801.5" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="/v1/Pod -&amp;gt; create/read/update/delete" vertex="1">
+          <mxGeometry height="30" width="317" x="116" y="-1046" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="project" vertex="1">
+          <mxGeometry height="60" width="120" x="85" y="-1256" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="service / app" vertex="1">
+          <mxGeometry height="60" width="120" x="85" y="-1196" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="team" vertex="1">
+          <mxGeometry height="60" width="120" x="85" y="-1136" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="namespace" vertex="1">
+          <mxGeometry height="30" width="120" x="230" y="-1181" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-51" edge="1" parent="1" source="RGpmGOlwLaLYF6EIyHh2-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" target="RGpmGOlwLaLYF6EIyHh2-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RGpmGOlwLaLYF6EIyHh2-50" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="object" vertex="1">
+          <mxGeometry height="80" width="80" x="-119.5" y="-1163" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

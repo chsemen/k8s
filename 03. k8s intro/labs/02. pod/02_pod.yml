@@ -1,4 +1,7 @@
 ---
+# k explain Pod
+# k explain Pod.metadata
+# k explain Pod.metadata.name
 apiVersion: v1
 kind: Pod
 metadata:
