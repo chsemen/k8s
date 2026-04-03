@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: japp
+  namespace: appns
+spec:
+  selector:
+    matchLabels:
+      app: japp
+  replicas: 1
+  template:
+    metadata:
+      name: japp
+      labels:
+        app: japp
+    spec:
+      containers:
+      - name: japp
+        image: registry.local:5000/library/app-boot:1.0.0
+        ports:
+          - containerPort: 80
+            name: mainport
+            protocol: TCP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-service
+  namespace: appns
+spec:
+  type: ClusterIP
+  selector:
+    app: app
+  ports:
+  - port: 8080
+    targetPort: mainport
+

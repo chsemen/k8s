@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
       - name: app
-        image: docker.io/library/nginx:1.28.0-bookworm@sha256:3048d7a6bad5fb1a1a2516249e570b85645a00411bad6b3126983577f040bb5f
+        image: docker.io/library/nginx:1.28.0-bookworm
         ports:
           - containerPort: 80
             name: mainport

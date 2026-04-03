@@ -1,0 +1,1 @@
+https://github.com/OWASP/DevSecOpsGuideline/blob/master/current-version/assets/images/Pipeline-view.png
