@@ -1,0 +1,30 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: httpd
+  labels:
+    app: httpd
+spec:
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 65535 # https://kubernetes.io/docs/tasks/configure-pod-container/security-context/
+    runAsGroup: 65535
+    seccompProfile:
+      type: RuntimeDefault # https://github.com/containerd/containerd/blob/main/contrib/seccomp/seccomp_default.go
+  containers:
+  - name: httpd
+    image: httpd:latest
+    securityContext:
+      allowPrivilegeEscalation: false
+      capabilities:
+        drop: ['ALL']
+    resources:
+      requests:
+        memory: "128Mi" # Mi, M
+        cpu: "500m" # m milli-cpu
+      limits:
+        memory: "256Mi" # Mi, M
+        cpu: "500m" # m milli-cpu
+    ports:
+      - containerPort: 80

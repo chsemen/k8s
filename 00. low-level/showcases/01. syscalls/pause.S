@@ -7,5 +7,5 @@ _start:
   syscall
 
   movq    $60, %rax # exit
-  movq    $9, %rdi
+  movq    $1, %rdi
   syscall

@@ -1,0 +1,20 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: httpd
+  labels:
+    app: httpd
+spec:
+  containers:
+  - name: httpd
+    image: httpd:latest
+    resources:
+      requests:
+        memory: "128Mi" # Mi, M
+        cpu: "500m" # m milli-cpu
+      limits:
+        memory: "256Mi" # Mi, M
+        cpu: "500m" # m milli-cpu
+    ports:
+      - containerPort: 80
