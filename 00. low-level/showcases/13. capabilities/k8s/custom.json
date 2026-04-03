@@ -1,0 +1,10 @@
+{
+	"securityContext": {
+		"allowPrivilegeEscalation": false,
+		"capabilities": {
+			"drop": [
+				"ALL"
+			]
+		}
+	}
+}

@@ -12,10 +12,10 @@ spec:
     image: registry.local:5000/library/app-boot:1.0.0
     resources:
       requests:
-        memory: "2000Mi" # Mi, M
-        cpu: "2000m" # m milli-cpu
+        memory: "500Mi" # Mi, M
+        cpu: "500m" # m milli-cpu
       limits:
-        memory: "2000Mi" # Mi, M
+        memory: "500Mi" # Mi, M
     ports:
       - containerPort: 8080
         name: mainport

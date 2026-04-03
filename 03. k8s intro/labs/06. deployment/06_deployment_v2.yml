@@ -31,8 +31,8 @@ spec:
             memory: "1000Mi" # Mi, M
             cpu: "1000m" # m milli-cpu
           limits:
-            memory: "2000Mi" # Mi, M
-            cpu: "2000m" # m milli-cpu
+            memory: "500Mi" # Mi, M
+            cpu: "500m" # m milli-cpu
         ports:
           - containerPort: 8080
         lifecycle:

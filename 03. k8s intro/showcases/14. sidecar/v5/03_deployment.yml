@@ -54,10 +54,10 @@ spec:
         imagePullPolicy: Always
         resources:
           requests:
-            memory: "2000Mi" # Mi, M
-            cpu: "2000m" # m milli-cpu
+            memory: "500Mi" # Mi, M
+            cpu: "500m" # m milli-cpu
           limits:
-            memory: "2000Mi" # Mi, M
+            memory: "500Mi" # Mi, M
         ports:
         - name: mainport
           containerPort: 8080
