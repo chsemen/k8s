@@ -1,0 +1,44 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: db-job
+  namespace: appns
+spec:
+  template:
+    spec:
+      hostAliases:
+      - ip: "192.168.56.11"
+        hostnames:
+        - "db.local"
+      containers:
+      - image: registry.local:5000/library/job-boot:1.0.0
+        name: db-job
+        # just for demo (TODO: specify resources)
+        resources: {}
+        volumeMounts:
+        - name: config-volume
+          mountPath: /app/application.properties
+          subPath: application.properties
+          readOnly: true
+        - name: secret-volume
+          mountPath: /app/configtree/spring.datasource.url
+          subPath: spring.datasource.url
+          readOnly: true
+        env:
+        - name: JAVA_TOOL_OPTIONS
+          value: '-XX:+PrintFlagsFinal'
+      restartPolicy: Never
+      volumes:
+      - name: config-volume
+        configMap:
+          name: app-config
+          items:
+          - key: application.properties
+            path: application.properties
+      - name: secret-volume
+        secret:
+          secretName: db-secret
+          items:
+          - key: spring.datasource.url
+            path: spring.datasource.url
+  ttlSecondsAfterFinished: 30

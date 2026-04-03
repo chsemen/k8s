@@ -1,0 +1,18 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: app-ingress
+  namespace: appns
+spec:
+  ingressClassName: nginx
+  rules:
+  - host: app.dev.local
+    http:
+      paths:
+      - backend:
+          service:
+            name: app-service
+            port:
+              number: 8080
+        path: /
+        pathType: Prefix

@@ -1,0 +1,8 @@
+services:
+  liteserver:
+    image: registry.local:5000/library/app-liteserver:1.0.0
+    build:
+      context: app-liteserverv1
+      dockerfile: Dockerfile.slim
+    ports:
+      - '9999:9999'

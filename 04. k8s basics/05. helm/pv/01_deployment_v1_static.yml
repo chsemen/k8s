@@ -1,0 +1,79 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app
+  namespace: appns
+spec:
+  selector:
+    matchLabels:
+      app: app
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 1
+  template:
+    metadata:
+      name: app
+      labels:
+        app: app
+    spec:
+      containers:
+      - name: app
+        image: nginx
+        ports:
+          - containerPort: 80
+            name: mainport
+            protocol: TCP
+        volumeMounts:
+          - name: nfs-share
+            mountPath: /opt/srv
+      volumes:
+        - name: nfs-share
+          persistentVolumeClaim:
+            claimName: nfs-claim
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: nfs-claim
+  namespace: appns
+spec:
+  volumeMode: Filesystem
+  accessModes:
+    - ReadWriteMany
+  resources:
+    requests:
+      storage: 1Mi
+  volumeName: nfs-volume
+---
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: nfs-volume
+spec:
+  volumeMode: Filesystem
+  accessModes:
+    - ReadWriteMany
+  capacity:
+    storage: 10Gi
+  nfs:
+    server: 192.168.56.11
+    path: /opt/srv
+  persistentVolumeReclaimPolicy: Retain
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-service
+  namespace: appns
+spec:
+  type: ClusterIP
+  selector:
+    app: app
+  ports:
+  - port: 8080
+    targetPort: mainport
+  

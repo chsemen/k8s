@@ -1,0 +1,26 @@
+gateway:
+  enabled: true
+  listeners:
+    web:
+      port: 8000
+      protocol: HTTP
+      namespacePolicy:
+        from: All
+
+providers:  # @schema additionalProperties: false
+  kubernetesIngress:
+    enabled: false
+
+  kubernetesGateway:
+    enabled: true
+
+logs:
+  general:
+    level: "DEBUG"  # @schema enum:[TRACE,DEBUG,INFO,WARN,ERROR,FATAL,PANIC]; default: "INFO"
+
+  access:
+    enabled: true
+
+service:
+  externalIPs:
+  - 192.168.57.101
